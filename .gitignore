@@ -1,0 +1,35 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets
+.env
+.env.*
+
+# Training checkpoints
+checkpoint-*/
+*.pt
+*.pth
+
+# OS files
+.DS_Store
+
+
+# Local environments and caches
+.venv*/
+__pycache__/
+*.pyc
+
+# Downloaded external tools
+llama.cpp/
+
+# Model weights and training checkpoints
+*.gguf
+*.safetensors
+*.bin
+checkpoint-*/

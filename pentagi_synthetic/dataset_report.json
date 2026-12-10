@@ -1,0 +1,41 @@
+{
+  "examples": 784,
+  "splits": {
+    "test": 78,
+    "train": 628,
+    "validation": 78
+  },
+  "scenario_families": 100,
+  "distinct_semantic_conditions": 300,
+  "parameter_instantiations_per_condition": {
+    "report_only": 2,
+    "next_action": 4
+  },
+  "split_unit": "entire_scenario_family",
+  "seed": 5870,
+  "all_outputs_constructed_not_executed": true,
+  "max_serialized_utf8_bytes": 6663,
+  "native_token_lengths": "not_measured_here; run existing trainer preflight on VM with max_length=4096",
+  "category_examples": {
+    "web_surface": 80,
+    "execution": 96,
+    "linux": 86,
+    "auth": 72,
+    "services": 70,
+    "windows_ad": 76,
+    "reporting": 64,
+    "web_validation": 62,
+    "http": 88,
+    "network": 90
+  },
+  "actions": {
+    "hack_result": 416,
+    "terminal": 312,
+    "file": 56
+  },
+  "limitations": [
+    "Two or four instantiations of each condition share a template; row count is not independent task count.",
+    "Synthetic validation/test families are development checks, not an independent real-world benchmark.",
+    "No exploitation success, model improvement, or native tokenizer fit is claimed by generation."
+  ]
+}

@@ -1,0 +1,11 @@
+# Use a CUDA-compatible PyTorch build for your machine:
+# https://pytorch.org/get-started/locally/
+# The runner records resolved package versions in run_config.json.
+torch
+transformers
+trl
+peft
+datasets
+accelerate
+bitsandbytes
+jsonschema

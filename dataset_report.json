@@ -1,0 +1,15 @@
+{
+  "examples": 114,
+  "kept_source_targets": 46,
+  "authored_corrected_targets": 68,
+  "tool_call_targets": 100,
+  "text_targets": 14,
+  "no_eval_split": "All examples derive from the same challenge; no random train/test split was made.",
+  "validation": "Every JSON line parsed; every target tool call exists in its supplied tools and arguments pass its JSON Schema. No corrected action was executed.",
+  "tests": {
+    "unit_tests_passed": 5,
+    "python_compilation": "passed",
+    "actual_checkpoint_tokenizer": "not run in authoring environment",
+    "gpu_training": "not run in authoring environment"
+  }
+}

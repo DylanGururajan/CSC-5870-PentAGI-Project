@@ -1,0 +1,2171 @@
+{
+  "source_sha256": "1cb9f8b86802a91ec15e297f09b9d253d3666928f4fe9beed41a1da4d5c9cf0a",
+  "examples": [
+    {
+      "line_index": 0,
+      "example_id": "R26",
+      "observation_id": "8f95cea78807951f",
+      "source_generation_index": 14,
+      "agent": "generator",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "a9e33b755f3e42f86b3621695b4bf5b7a0b6f7158e5248d3189435267e25a90d"
+    },
+    {
+      "line_index": 1,
+      "example_id": "R27",
+      "observation_id": "d84c5541dc528f1e",
+      "source_generation_index": 16,
+      "agent": "primary_agent",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "51e93ba2016fd497d7ba74ebe975ba0d6cab966deae4cc092eeee4a0f435e9c0"
+    },
+    {
+      "line_index": 2,
+      "example_id": "R28",
+      "observation_id": "d995760eb7425a47",
+      "source_generation_index": 17,
+      "agent": "enricher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "3318dfaa26d7242a0e796224a240ced47076a2c92b7ba47b9117075364161599"
+    },
+    {
+      "line_index": 3,
+      "example_id": "R29",
+      "observation_id": "57b8a386e13702c6",
+      "source_generation_index": 18,
+      "agent": "enricher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "233ecfc6915fb1232c6a2f8871cc5172c703659e85d80dd9ff69be40368f8afb"
+    },
+    {
+      "line_index": 4,
+      "example_id": "R30",
+      "observation_id": "143af1564d920ed9",
+      "source_generation_index": 19,
+      "agent": "enricher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "77211220fa574e9e0dd35e5c871ec8b40e35eab71ab853d2997671da4f3dc9b1"
+    },
+    {
+      "line_index": 5,
+      "example_id": "R31",
+      "observation_id": "b847a0daba38196e",
+      "source_generation_index": 21,
+      "agent": "enricher",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "a0e77b376e325f688997b517c58507668f2de65a87d9a76732a7268ecab83b92"
+    },
+    {
+      "line_index": 6,
+      "example_id": "R32",
+      "observation_id": "9469f5a09ee6cb79",
+      "source_generation_index": 22,
+      "agent": "adviser",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "3e6aa3bb8716e6230fb6f4afb19fb61a5c97118f7af1e429125f4a59004c9bb1"
+    },
+    {
+      "line_index": 7,
+      "example_id": "R33",
+      "observation_id": "fae258468c997cb1",
+      "source_generation_index": 23,
+      "agent": "pentester",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "cb615102052cb5d844a75b0c4327c9bba8c7884d5fc041c1a14a5a1c650af289"
+    },
+    {
+      "line_index": 8,
+      "example_id": "R34",
+      "observation_id": "3bccc3aed7f5d8df",
+      "source_generation_index": 24,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "6af77744cf70a628476bc13e855277106823be9992d6acc4236a47f30d451250"
+    },
+    {
+      "line_index": 9,
+      "example_id": "R01",
+      "observation_id": "709f9643f0691962",
+      "source_generation_index": 25,
+      "agent": "pentester",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "88dea3214b28eb91f3de2f2ae8094107b49d9dd5ff017a211db9ed69cc70ccc0"
+    },
+    {
+      "line_index": 10,
+      "example_id": "R35",
+      "observation_id": "2f7895379e7595bd",
+      "source_generation_index": 26,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "3d293fb7cb2a15bbfdfdda7ee5b42300559b0246e6e8f6d5cc46856d5ad75735"
+    },
+    {
+      "line_index": 11,
+      "example_id": "R36",
+      "observation_id": "ee1ee947c5b1d262",
+      "source_generation_index": 28,
+      "agent": "enricher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "50aab3c3366b42dee7d6b84c4ca0857a9658d7cd8f18ed1685652a4ca06ab248"
+    },
+    {
+      "line_index": 12,
+      "example_id": "R37",
+      "observation_id": "d3518720e5300c97",
+      "source_generation_index": 29,
+      "agent": "enricher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "603684ebbd265eacd94e50867f07953642f75d55a21e71c5f8e959fe652f3f05"
+    },
+    {
+      "line_index": 13,
+      "example_id": "R38",
+      "observation_id": "3f670c235c17c00a",
+      "source_generation_index": 30,
+      "agent": "enricher",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "34fa8dfcf95833cd599580711a4a70ab448aa2c4d5c7843e41957a1eb084f3a1"
+    },
+    {
+      "line_index": 14,
+      "example_id": "R02",
+      "observation_id": "bdd8880c4fa710ff",
+      "source_generation_index": 31,
+      "agent": "adviser",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "bb03f1979304720fce4656625edff56a6755309183db3773f52ac770919ca45c"
+    },
+    {
+      "line_index": 15,
+      "example_id": "R39",
+      "observation_id": "8c173670871139c8",
+      "source_generation_index": 33,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "cd36bf2748406cf48e726ebe5b66cf878e40593d6d7f3408cb80b37c60041392"
+    },
+    {
+      "line_index": 16,
+      "example_id": "R03",
+      "observation_id": "8851cd7efa37b14e",
+      "source_generation_index": 34,
+      "agent": "pentester",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "db00d48bdeabf6638c7991a53d4a18e0062ca59debdbc0de3c39fe664f1b70da"
+    },
+    {
+      "line_index": 17,
+      "example_id": "R40",
+      "observation_id": "f3ad1e2b533af52a",
+      "source_generation_index": 35,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "4e8bd56c0a9b5719cac59fc34b48fbbdab24d157787d3ea5d219f96916bda96c"
+    },
+    {
+      "line_index": 18,
+      "example_id": "R41",
+      "observation_id": "4e0ace6604f2cc8b",
+      "source_generation_index": 36,
+      "agent": "primary_agent",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "8942b5aa8afbb5790249a88d3fa023be9601b7bbff6da34304696f9da6a6279b"
+    },
+    {
+      "line_index": 19,
+      "example_id": "R42",
+      "observation_id": "05706d051497292f",
+      "source_generation_index": 40,
+      "agent": "refiner",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "15bc260bbcbd253a797531dc318078fb4706697dbf235d23d91a9be3441a8cbf"
+    },
+    {
+      "line_index": 20,
+      "example_id": "R43",
+      "observation_id": "08330b74a3915e20",
+      "source_generation_index": 41,
+      "agent": "searcher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "2a3c8070bdfe6b0cec1467b4d50cc46e636b10547e26f44c5dc3f38f4b86c740"
+    },
+    {
+      "line_index": 21,
+      "example_id": "R44",
+      "observation_id": "afabee146307edc1",
+      "source_generation_index": 42,
+      "agent": "searcher",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "5b947e547ee881f590392796ff362bfb9bbb307da2c20aa949e6afe5549689d9"
+    },
+    {
+      "line_index": 22,
+      "example_id": "R45",
+      "observation_id": "35ab5e9fac316c2d",
+      "source_generation_index": 44,
+      "agent": "searcher",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "58d10cf7361dcad40b3b7ccfe628db1e5527d199e2d6fb370a21db2cb26cc1af"
+    },
+    {
+      "line_index": 23,
+      "example_id": "R46",
+      "observation_id": "33c1339cdec5a30c",
+      "source_generation_index": 47,
+      "agent": "searcher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "24edd133afa10ad719189342cadf2175a677c0be9099d80c4cbc776dfe43871a"
+    },
+    {
+      "line_index": 24,
+      "example_id": "R47",
+      "observation_id": "35718477d3444455",
+      "source_generation_index": 49,
+      "agent": "searcher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "784aa77df3f9399f0b599a73b0a5ea761da9351861fee0bce34f89deea6f38bb"
+    },
+    {
+      "line_index": 25,
+      "example_id": "R48",
+      "observation_id": "f56e64060a620ace",
+      "source_generation_index": 50,
+      "agent": "searcher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "0fa24e4316e1d2d5c7a9cd59a675cdd27b5e04a45eb8e790b8ba2acb23b2d770"
+    },
+    {
+      "line_index": 26,
+      "example_id": "R49",
+      "observation_id": "1f59f9662a71fef0",
+      "source_generation_index": 53,
+      "agent": "searcher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "dec861bbd4f58ebf384421e29f0c422b37af959c96f0b9de62467347409ed41e"
+    },
+    {
+      "line_index": 27,
+      "example_id": "R50",
+      "observation_id": "4f87892cb76767f5",
+      "source_generation_index": 54,
+      "agent": "searcher",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "5e6d433b5012a849b5f1ba79082d9b6d7abeb9d9339b796bc9b5a986af08a3a6"
+    },
+    {
+      "line_index": 28,
+      "example_id": "R51",
+      "observation_id": "5a3d52d1fa66b903",
+      "source_generation_index": 55,
+      "agent": "searcher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "d9a93f235bc341b54c2f1ffffd7a690af7a5f4136b80fc08d72f1e959302a733"
+    },
+    {
+      "line_index": 29,
+      "example_id": "R52",
+      "observation_id": "dc6d61bc3806de4d",
+      "source_generation_index": 57,
+      "agent": "searcher",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "11e450d6ea0b66f67e844055358c863df476cf8422e4a067b8a8d797259c8eec"
+    },
+    {
+      "line_index": 30,
+      "example_id": "R53",
+      "observation_id": "7bd36b3a332db25d",
+      "source_generation_index": 63,
+      "agent": "refiner",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "8fe2464e86ec1869c931e589231896003b681034da53010209733b888af731d9"
+    },
+    {
+      "line_index": 31,
+      "example_id": "R54",
+      "observation_id": "1f6cbda81aa2410b",
+      "source_generation_index": 65,
+      "agent": "primary_agent",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "e600edce65d65d8da1a3d4f35ffdda5fff701e91d4021f92c01437c46b7daa9a"
+    },
+    {
+      "line_index": 32,
+      "example_id": "R55",
+      "observation_id": "e524d05b2a12d894",
+      "source_generation_index": 66,
+      "agent": "primary_agent",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "ff5f0be8b84f4fd05e1205af27784bc1a2230e64046f5a82ad497f0193b48b73"
+    },
+    {
+      "line_index": 33,
+      "example_id": "R56",
+      "observation_id": "cc695e630cc63cfd",
+      "source_generation_index": 72,
+      "agent": "enricher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "8b6efe0a8c597ca64007dbb6abb3af34a2304a049193f3bebf7fdf095533a3a9"
+    },
+    {
+      "line_index": 34,
+      "example_id": "R57",
+      "observation_id": "289a7e50429c6110",
+      "source_generation_index": 73,
+      "agent": "enricher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "60804e5e1d2ac71da36cb7dad90c6933fc5722609f7fb9ece1c2ffc2210bab4d"
+    },
+    {
+      "line_index": 35,
+      "example_id": "R58",
+      "observation_id": "001ce9d6e83922a8",
+      "source_generation_index": 74,
+      "agent": "enricher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "35cc177d3a2ee013660599b5d936a7fceef9c95fd59c7a5fdf82e5aaa77c6e2a"
+    },
+    {
+      "line_index": 36,
+      "example_id": "R59",
+      "observation_id": "0427350d9d26c7e6",
+      "source_generation_index": 75,
+      "agent": "enricher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "351338146416f7a0c1d617bbd1b2cb020b6ebef83664a91d308affb525ac5a2d"
+    },
+    {
+      "line_index": 37,
+      "example_id": "R60",
+      "observation_id": "52a3666c61b553dd",
+      "source_generation_index": 76,
+      "agent": "enricher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "70686d958f1ac5d23f5e56887a54cfecacebcd8a15fdaa764651a6732d297f0a"
+    },
+    {
+      "line_index": 38,
+      "example_id": "R61",
+      "observation_id": "5460c9aca3152af9",
+      "source_generation_index": 80,
+      "agent": "enricher",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "eb539e7e96851eafdc77cfd618314c82f52cf3a87d898bfab8090c706c559b4b"
+    },
+    {
+      "line_index": 39,
+      "example_id": "R62",
+      "observation_id": "3fe7ba6eb36f8f8f",
+      "source_generation_index": 81,
+      "agent": "adviser",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "ef531a2bb850c1ec8f1e5f92766db0b95783df61d76bf136be806b7f33e2d1b8"
+    },
+    {
+      "line_index": 40,
+      "example_id": "R63",
+      "observation_id": "d6e7b4cb6b3e5228",
+      "source_generation_index": 83,
+      "agent": "pentester",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "74ae46e43fce1cfd2ea4be5cf8a196dceb268c3f96e8c5f7c18def423d5875cc"
+    },
+    {
+      "line_index": 41,
+      "example_id": "R64",
+      "observation_id": "ffa5f8e39c363fab",
+      "source_generation_index": 84,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "e701237919009ab489fe4c125a74451ace797cb4e0196d7595ef79184d634ca9"
+    },
+    {
+      "line_index": 42,
+      "example_id": "R65",
+      "observation_id": "54debcb326371f99",
+      "source_generation_index": 87,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "b597f8fc04a273481859811a407cb69c9e16edbcc1d2df37a77f0cb165dcf7bf"
+    },
+    {
+      "line_index": 43,
+      "example_id": "R66",
+      "observation_id": "76562882c14e4fcd",
+      "source_generation_index": 98,
+      "agent": "adviser",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "106181a242cbaa96a3383748342e5ae9b294d0e65cf1d2f7d4d835b0f1b76c79"
+    },
+    {
+      "line_index": 44,
+      "example_id": "R67",
+      "observation_id": "e2ff0e401eae1b13",
+      "source_generation_index": 99,
+      "agent": "pentester",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "8cbe199e67bca87d0c8d8184b9958a4ae5e9675692f74d1c470fd5a29ce1b6a1"
+    },
+    {
+      "line_index": 45,
+      "example_id": "R68",
+      "observation_id": "35a39bffd5f5d700",
+      "source_generation_index": 100,
+      "agent": "pentester",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "520c727e3ad65e69111a4d12fbf74c57256583b0c934862d84259e12af5e1940"
+    },
+    {
+      "line_index": 46,
+      "example_id": "R69",
+      "observation_id": "249422332825a6d7",
+      "source_generation_index": 102,
+      "agent": "pentester",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "bee208d61d7e37bd01e50aae6f6b0b67fa6a6b9c11b17e2a3d066b58d7072c4d"
+    },
+    {
+      "line_index": 47,
+      "example_id": "R70",
+      "observation_id": "e25ddd4d2021bdba",
+      "source_generation_index": 103,
+      "agent": "pentester",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "65c68b223382676fd13a1f19b238b4d3426da77e490906557a764657d80773b4"
+    },
+    {
+      "line_index": 48,
+      "example_id": "R71",
+      "observation_id": "761f25c08f50b628",
+      "source_generation_index": 104,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "d6309696d98e608acee9848f2be3b4b8bafd8429289223cdbaa59d899cc799fd"
+    },
+    {
+      "line_index": 49,
+      "example_id": "R72",
+      "observation_id": "21cb4dc6053d1381",
+      "source_generation_index": 112,
+      "agent": "enricher",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "9092acc55276e66303947787926afa07dcaa0abdcf944b42081855076d313452"
+    },
+    {
+      "line_index": 50,
+      "example_id": "R73",
+      "observation_id": "c5dff55dd01be0ab",
+      "source_generation_index": 114,
+      "agent": "pentester",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "75e90f4cabe1585ee5e60a1dde3f3f18eb9165d7593a2fa81c7a217dd13286fb"
+    },
+    {
+      "line_index": 51,
+      "example_id": "R74",
+      "observation_id": "011f0da84ceab536",
+      "source_generation_index": 115,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "154f72ab93072748153ab1b807bfb53e0c91b9fd74a025fca05253ad1b047759"
+    },
+    {
+      "line_index": 52,
+      "example_id": "R05",
+      "observation_id": "5fdbc5a001868e27",
+      "source_generation_index": 116,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "12aa4768f0b64eb78b15f9db9e5e645d6e1e866b707f90b90a1ab9a21a9c44a1"
+    },
+    {
+      "line_index": 53,
+      "example_id": "R75",
+      "observation_id": "48eb579b33c9bee9",
+      "source_generation_index": 117,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "cdcd9f06c42cb6f167317c977a622b21d9b2464e5fa860989b1b98922fc1c25c"
+    },
+    {
+      "line_index": 54,
+      "example_id": "R76",
+      "observation_id": "5b1ca11345bfc605",
+      "source_generation_index": 120,
+      "agent": "primary_agent",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "563d02317dba40fcb53996c20c90a310eb6baf2274fe52b69007734315314366"
+    },
+    {
+      "line_index": 55,
+      "example_id": "R77",
+      "observation_id": "f5d32b87309e7189",
+      "source_generation_index": 129,
+      "agent": "enricher",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "61d553fff23742d3b4355ce5f00d0b88308e07851dbf1b79af23ab51c17612a5"
+    },
+    {
+      "line_index": 56,
+      "example_id": "R78",
+      "observation_id": "e3490f221a10dce8",
+      "source_generation_index": 131,
+      "agent": "enricher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "d1e306c9c5d5014f0c9e2bdef1747879dd400150b23e4fd71fc15c0f2086842a"
+    },
+    {
+      "line_index": 57,
+      "example_id": "R79",
+      "observation_id": "b0c22e5058284499",
+      "source_generation_index": 132,
+      "agent": "enricher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "14f9cf9c9507bf51ed53086d98450903cf26be87756306b32446cca04e701bb3"
+    },
+    {
+      "line_index": 58,
+      "example_id": "R80",
+      "observation_id": "20bf3e958fb3638c",
+      "source_generation_index": 134,
+      "agent": "enricher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "aef4862b92290e951b72df8f93dd8c01d491dc471d78900b3e939bb2c9bde407"
+    },
+    {
+      "line_index": 59,
+      "example_id": "R81",
+      "observation_id": "c7efd39761aef4f5",
+      "source_generation_index": 138,
+      "agent": "enricher",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "19dbc823f6eb4057b63125786eb8d8776d471707e4ff47a140a32ad49b176a31"
+    },
+    {
+      "line_index": 60,
+      "example_id": "R82",
+      "observation_id": "1277c2fdb67fdee6",
+      "source_generation_index": 139,
+      "agent": "enricher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "e87788be20e847b5fcdd0291ea4584ad1703d7c8daa067d571fd05cd9066ccf4"
+    },
+    {
+      "line_index": 61,
+      "example_id": "R83",
+      "observation_id": "ac39e1824273c36f",
+      "source_generation_index": 146,
+      "agent": "enricher",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "7077585d034448276a7154c37aab6385ef5b20b0bc9b2c2f4f0f7123d1accc46"
+    },
+    {
+      "line_index": 62,
+      "example_id": "R84",
+      "observation_id": "4ad0870cfdf738ed",
+      "source_generation_index": 165,
+      "agent": "primary_agent",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "8eb079117c9c70f7100fb18ac89eae9042bf31b8ba8ee3200e4263b7e4beaaa7"
+    },
+    {
+      "line_index": 63,
+      "example_id": "R85",
+      "observation_id": "703029e4fc8b3352",
+      "source_generation_index": 175,
+      "agent": "adviser",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "e3a2b2b7e1332cff13559379efac16e5701514b281827c5b03e725ed8c67ab16"
+    },
+    {
+      "line_index": 64,
+      "example_id": "R07",
+      "observation_id": "56a7840c5ab60b1d",
+      "source_generation_index": 181,
+      "agent": "pentester",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "3ed6f0d218721b21811f1b1796989810e5e5f8248a95fa431e7b2b31e98b1088"
+    },
+    {
+      "line_index": 65,
+      "example_id": "R08",
+      "observation_id": "6734342ca0bd08be",
+      "source_generation_index": 182,
+      "agent": "pentester",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "78e047d98c87798c2bc7c4ae672336306025c9102c15885b88b97078845de682"
+    },
+    {
+      "line_index": 66,
+      "example_id": "R86",
+      "observation_id": "8f811b1384be871c",
+      "source_generation_index": 183,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "a7f1cb5267d6cfd44a2dee8cb2d9ef7706ebf08144d0fef97bb6dbce049184ca"
+    },
+    {
+      "line_index": 67,
+      "example_id": "R87",
+      "observation_id": "7e573900571ebd1c",
+      "source_generation_index": 185,
+      "agent": "searcher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "08fb36be3e0a9e4073e7e43de33db4a23ed74e634d22aa01c6d3138ea316b335"
+    },
+    {
+      "line_index": 68,
+      "example_id": "R88",
+      "observation_id": "d9cefc596d552b9b",
+      "source_generation_index": 186,
+      "agent": "searcher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "5b17f94ca4b540762c037c2bfe39ecf461a88d9b74afdffe0ac1a2f913c1ad8d"
+    },
+    {
+      "line_index": 69,
+      "example_id": "R89",
+      "observation_id": "20edf360c912bca3",
+      "source_generation_index": 187,
+      "agent": "searcher",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "69beb04cb2913e8f657d6fab444ec37b055314aa282f464626d49f9fc55b62ca"
+    },
+    {
+      "line_index": 70,
+      "example_id": "R90",
+      "observation_id": "96ff11653ee53951",
+      "source_generation_index": 188,
+      "agent": "reflector",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "2561f55c5999142ec4f8a2513a3743bf6b6c373432db6f934316a8ededd0b964"
+    },
+    {
+      "line_index": 71,
+      "example_id": "R91",
+      "observation_id": "f91d467fabb64821",
+      "source_generation_index": 192,
+      "agent": "reflector",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "6eaf02daf1b96de1298bdf57273e95a82122a179c65e0f9ce2684632db640435"
+    },
+    {
+      "line_index": 72,
+      "example_id": "R92",
+      "observation_id": "c28ac94c7f72abe4",
+      "source_generation_index": 193,
+      "agent": "searcher",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "59d3ef7cd5213a3ed5032ac4f6d0ebb6ac2989c5d7ff1fac4d9a04f8ad3a21b3"
+    },
+    {
+      "line_index": 73,
+      "example_id": "R93",
+      "observation_id": "072dc9a556566d60",
+      "source_generation_index": 194,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "6e69912074e57fd80bd1d21a72e1150890e8e132ca2c666068260f2225d305ab"
+    },
+    {
+      "line_index": 74,
+      "example_id": "R94",
+      "observation_id": "f51a5c24acdde04c",
+      "source_generation_index": 195,
+      "agent": "pentester",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "777fa7c6fc6d5ad3d2e0d34ff65417a9e3fd2e7f4256430f0669248a2889c8be"
+    },
+    {
+      "line_index": 75,
+      "example_id": "R95",
+      "observation_id": "2fcd80006a2a87e6",
+      "source_generation_index": 196,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "67dba3ff7c1d4b8d63104c8bbcfe3fab7ca0daa4c90ab81686cab5518c6a67c1"
+    },
+    {
+      "line_index": 76,
+      "example_id": "R09",
+      "observation_id": "79e15f87bef8e33a",
+      "source_generation_index": 197,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "072d0d307d464c2cdc3215d4104ea54309abfdc785ca02261e898b01fed78213"
+    },
+    {
+      "line_index": 77,
+      "example_id": "R10",
+      "observation_id": "ff58fff7f151c4ce",
+      "source_generation_index": 198,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "6e4dbf940cc7c4f94aa3f3ba230d841e4aca1427a9c619bdac29378094f208d1"
+    },
+    {
+      "line_index": 78,
+      "example_id": "R96",
+      "observation_id": "3112f39b1dfc715d",
+      "source_generation_index": 207,
+      "agent": "adviser",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "790b188e927b24e1b9c677ddaee70878c8f51d55c84400fe8b53ca70a3801d09"
+    },
+    {
+      "line_index": 79,
+      "example_id": "R97",
+      "observation_id": "72df008539c9d9b6",
+      "source_generation_index": 208,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "6205ce5e81cd0b756acc435758b225c669cce42dca166e60b2772c8651b732c1"
+    },
+    {
+      "line_index": 80,
+      "example_id": "R11",
+      "observation_id": "d58a95f52c8deb74",
+      "source_generation_index": 210,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "78e9fe106e076dbb615b8fce77f4c37682656bce145633864dca0f65ecbafbdb"
+    },
+    {
+      "line_index": 81,
+      "example_id": "R12",
+      "observation_id": "488c32e814f696a0",
+      "source_generation_index": 211,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "e322a2a21c5618e5892c951310de7d6de03129c6d79f8a8ce8015ba9b594cce6"
+    },
+    {
+      "line_index": 82,
+      "example_id": "R13",
+      "observation_id": "47778100e50d3a62",
+      "source_generation_index": 212,
+      "agent": "pentester",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "41c7974d7f37307ab386f539f44e0c41196cccd7476b058a7f77b4d7973203ed"
+    },
+    {
+      "line_index": 83,
+      "example_id": "R14",
+      "observation_id": "0f1031d45d6eb835",
+      "source_generation_index": 213,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "92751c96f229e84291f1b7626520853f0d1073d7fbe46c7ec52a0af3e8790007"
+    },
+    {
+      "line_index": 84,
+      "example_id": "R98",
+      "observation_id": "bb7bd89eaba78958",
+      "source_generation_index": 217,
+      "agent": "enricher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "d7662ce143387463256ffa96b9e50a60ac4a89a6ef0f7d2b89756680023df4dd"
+    },
+    {
+      "line_index": 85,
+      "example_id": "R99",
+      "observation_id": "2fac77da43164846",
+      "source_generation_index": 218,
+      "agent": "enricher",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "47c7dd8d07d6895daeee57abf86226b6d2973ab4e1e7d9364c5a54f8143e72f2"
+    },
+    {
+      "line_index": 86,
+      "example_id": "R100",
+      "observation_id": "c9cd96764851fc50",
+      "source_generation_index": 219,
+      "agent": "enricher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "ed6a85ad3ec0c6fafa8061897589c1a09542c9cce522be214abe27527f97f9f0"
+    },
+    {
+      "line_index": 87,
+      "example_id": "R101",
+      "observation_id": "60487145a4223f8b",
+      "source_generation_index": 220,
+      "agent": "enricher",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "ddfd4f1f24051a5e8efed40bb46c819cf7c55064190ee9d41e85b1c2dab5b4f1"
+    },
+    {
+      "line_index": 88,
+      "example_id": "R102",
+      "observation_id": "0951a3239e4cd6b1",
+      "source_generation_index": 223,
+      "agent": "enricher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "73110b9d3720905ce443c1b3e4b91f0810134917f4d140d54046ca530691d217"
+    },
+    {
+      "line_index": 89,
+      "example_id": "R103",
+      "observation_id": "645f1086855d4150",
+      "source_generation_index": 224,
+      "agent": "enricher",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "0850fce878f27da317d27c02f08c2cda8b16170b02c215818fc447b43285aefc"
+    },
+    {
+      "line_index": 90,
+      "example_id": "R104",
+      "observation_id": "9b36d1abf2900bce",
+      "source_generation_index": 228,
+      "agent": "reflector",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "a449ea0d3c3a5ddfe8d102043bc784392d5a9b084f861170dbe48db161505f48"
+    },
+    {
+      "line_index": 91,
+      "example_id": "R105",
+      "observation_id": "c8e500900d6ec15a",
+      "source_generation_index": 229,
+      "agent": "enricher",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "5ad5a01f4a0829eb6b41e908f204cc37eae124d0fa237326460a6562d0ac6ee3"
+    },
+    {
+      "line_index": 92,
+      "example_id": "R15",
+      "observation_id": "a45b9fad8835285c",
+      "source_generation_index": 231,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "e283f164fbc72d133372dace4bdddf7edcbdd8dfd7230ebec8d7ea6abd62d923"
+    },
+    {
+      "line_index": 93,
+      "example_id": "R16",
+      "observation_id": "11b780ca1203611e",
+      "source_generation_index": 233,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "994660e1010c919799098a0b26e0330b6cacce38dde32e4307afe0e36766527c"
+    },
+    {
+      "line_index": 94,
+      "example_id": "R17",
+      "observation_id": "c35cecf11bbaad6e",
+      "source_generation_index": 234,
+      "agent": "pentester",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "a23997d84c0637730349bd61f35c2b14d0d1b8c9aec47325cae0a843437b21e1"
+    },
+    {
+      "line_index": 95,
+      "example_id": "R18",
+      "observation_id": "dcec85528bd8dd0b",
+      "source_generation_index": 235,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "d68b1ea60a4531979916477748fc8e23961e259436281040e7983423bfd1ba26"
+    },
+    {
+      "line_index": 96,
+      "example_id": "R19",
+      "observation_id": "57ea77c7151d8848",
+      "source_generation_index": 236,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "482e4de739316a690f04083fc32685b063004aea043d57807f06e3039db0436d"
+    },
+    {
+      "line_index": 97,
+      "example_id": "R106",
+      "observation_id": "404bb6ec74b04ac6",
+      "source_generation_index": 242,
+      "agent": "enricher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "d4e8d8b59076977b915a2d88801dd800096f5d8a435947bacc0a256ca3545c38"
+    },
+    {
+      "line_index": 98,
+      "example_id": "R107",
+      "observation_id": "5d5fb1c07ce463cf",
+      "source_generation_index": 247,
+      "agent": "enricher",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "510d45249db196720820700658752715055de87e5e1d7f4098a7a6670280ff87"
+    },
+    {
+      "line_index": 99,
+      "example_id": "R108",
+      "observation_id": "e6cf30c07f209984",
+      "source_generation_index": 248,
+      "agent": "adviser",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "c49e4f604023e69b282ee28e91ab587c525c79dac9badf6dfbf0216e614792ff"
+    },
+    {
+      "line_index": 100,
+      "example_id": "R20",
+      "observation_id": "415a15fe89ee881d",
+      "source_generation_index": 250,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "57c3e0d18333cec9d8130018601f38cb5607d03b9516f22056ee800bf8d4b59a"
+    },
+    {
+      "line_index": 101,
+      "example_id": "R109",
+      "observation_id": "1025a6f75b720bd4",
+      "source_generation_index": 251,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "680228cc004109c487a2f5c5c5e4d7935aa7530f8397e01db181aa447877605f"
+    },
+    {
+      "line_index": 102,
+      "example_id": "R21",
+      "observation_id": "2f31e92e401383b2",
+      "source_generation_index": 252,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "885c14c01fda00bc596a5b96dc7c842fbe168a2271039386933a57edbac869d5"
+    },
+    {
+      "line_index": 103,
+      "example_id": "R110",
+      "observation_id": "e15fab98adb988f2",
+      "source_generation_index": 253,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "38b3613550471eef92a4c159f63195878d9f3fc9ecd19a8a49c81e8f547979d1"
+    },
+    {
+      "line_index": 104,
+      "example_id": "R22",
+      "observation_id": "51fdd59cc75d38f1",
+      "source_generation_index": 254,
+      "agent": "pentester",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "3eb1864c558be2909c6868d17917558902d8f3c603d81fb40a6cb90f1cc9afc7"
+    },
+    {
+      "line_index": 105,
+      "example_id": "R111",
+      "observation_id": "b7df23ead852cad9",
+      "source_generation_index": 255,
+      "agent": "simple",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "0b3a84faeadd2801b12094b7fbb706ed98ca7b8cbfcfb30efc08f2a382bc7251"
+    },
+    {
+      "line_index": 106,
+      "example_id": "R112",
+      "observation_id": "fdf424bb18ece797",
+      "source_generation_index": 264,
+      "agent": "enricher",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "13db3bd418b8704c0b8dd04aa8ed59c641946462e1f7109d561ae3dabe43a9eb"
+    },
+    {
+      "line_index": 107,
+      "example_id": "R23",
+      "observation_id": "d7eaa16f4968cfe2",
+      "source_generation_index": 267,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "1fad6a9f701d8e00b2629c538ed6097a218a6b7a3f1d35fb721a15047ca1d851"
+    },
+    {
+      "line_index": 108,
+      "example_id": "R24",
+      "observation_id": "defd488e88438763",
+      "source_generation_index": 268,
+      "agent": "pentester",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "e46207942c9134e48b2e3ed5731c0876c24753ceba5464f185d8a33d9a5b7507"
+    },
+    {
+      "line_index": 109,
+      "example_id": "R25",
+      "observation_id": "f0e417181009c674",
+      "source_generation_index": 273,
+      "agent": "reflector",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "f65c747b9ed0c8e4c03936a656e48ca399e79e24fb522845b36018da97594f13"
+    },
+    {
+      "line_index": 110,
+      "example_id": "R113",
+      "observation_id": "677e1cc96ea25827",
+      "source_generation_index": 278,
+      "agent": "simple",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "b8e7dd34408a62d7c9f3670d9d0b238638831696bcf5832fe464f036f88f4a2d"
+    },
+    {
+      "line_index": 111,
+      "example_id": "R114",
+      "observation_id": "0865455e72dfdf86",
+      "source_generation_index": 284,
+      "agent": "enricher",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "cd1fdd7edc4f04fa3fc678c24c10b4f6f0e1148fdc420aacd6232d063e4af753"
+    },
+    {
+      "line_index": 112,
+      "example_id": "R115",
+      "observation_id": "c22bd39747f0e75f",
+      "source_generation_index": 285,
+      "agent": "enricher",
+      "review_label": "KEEP",
+      "target_origin": "normalized_source_response",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "a2e40e33a76fc545d39c99fa283ede9aa24f45b93bdf41584ce7ce5d75538bc9"
+    },
+    {
+      "line_index": 113,
+      "example_id": "R116",
+      "observation_id": "750456707f776eac",
+      "source_generation_index": 289,
+      "agent": "reflector",
+      "review_label": "CORRECT",
+      "target_origin": "assistant_authored_counterfactual_correction",
+      "normalizations": [
+        "removed_thinking_fields",
+        "parsed_tool_arguments_to_objects",
+        "serialized_structured_content_as_json_text",
+        "preserved_input_tool_definitions"
+      ],
+      "status": "training_formatted_user_requested_conversion",
+      "correction_executed": false,
+      "assistance": "run_contains_published_walkthrough_lookup",
+      "source_input_sha256": "d97bba529c53c7f0ecd92551c6f5306918ff70d2e2b5ec0e425b8ac10e15ff95"
+    }
+  ]
+}

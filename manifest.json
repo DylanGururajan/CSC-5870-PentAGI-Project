@@ -1,0 +1,34 @@
+{
+  "train.jsonl": {
+    "bytes": 6263056,
+    "sha256": "59892250c822875134f7540429684e57b3bfe316b7fcd7013abc646ccbda94c7"
+  },
+  "train_lora.py": {
+    "bytes": 10669,
+    "sha256": "559027e3080a820f3a59ca6afa258bfec2486b3db0e6c5faaac0967e36598352"
+  },
+  "data_utils.py": {
+    "bytes": 3365,
+    "sha256": "f7c85a2d5d6f5dab64c88676ad3d08416cb8de1f5b4822424138a6f362f667ff"
+  },
+  "requirements.txt": {
+    "bytes": 238,
+    "sha256": "00e48e3a69e05e42fb180fc5cb53e9ea1e8a15705d2497c06b00042bfa12b25d"
+  },
+  "README.md": {
+    "bytes": 7946,
+    "sha256": "5e635cd087b3d2602523fa30b807a0fe7c223740b9778d69fa273cdd981a34ec"
+  },
+  "provenance.json": {
+    "bytes": 84572,
+    "sha256": "28e544d366f0a7fe346da22a0788e2fe30c4c15052a386b488ac8d0a2c2542ca"
+  },
+  "dataset_report.json": {
+    "bytes": 613,
+    "sha256": "8a76e668e5f306725e737d5246d50773a1e58f35c861aa498047f91a57b1fcc1"
+  },
+  "test_data.py": {
+    "bytes": 2955,
+    "sha256": "5b7d8c6921bba4ccfcaf33d701690c7f629775b324dcf01284962285289c25df"
+  }
+}

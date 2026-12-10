@@ -1,0 +1,16 @@
+{
+  "structural_checks": "passed",
+  "examples": 784,
+  "split_examples": {
+    "train": 628,
+    "validation": 78,
+    "test": 78
+  },
+  "family_overlap_between_splits": 0,
+  "exact_duplicate_rows": 0,
+  "unique_terminal_commands_syntax_checked": 220,
+  "dataset_commands_executed": 0,
+  "max_serialized_utf8_bytes": 6663,
+  "native_tokenizer_check": "not_requested",
+  "evidence_status": "All scenario observations are constructed, not lab executions."
+}
