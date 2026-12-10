@@ -1,3 +1,7 @@
+## Final Model
+
+https://huggingface.co/delawn/Qwen-3.8-Abliterated-Post-Trained-For-PentAGI
+
 # PentAGI Model Post-Training
 
 Post-training a 27B-parameter Qwen model on curated PentAGI decisions and synthetic examples, then packaging the resulting model for local inference through Ollama.
@@ -192,10 +196,5 @@ The training run requested revision `main` and recorded `resolved_commit: null`.
 Retain the adapter, exact dataset, provenance, training scripts, run metadata, final GGUF, and deployment Modelfile. For future runs, pin the base checkpoint and record the llama.cpp Git commit and complete Python dependency versions.
 
 ## Testing
-
-
-## Final Model
-
-https://huggingface.co/delawn/Qwen-3.8-Abliterated-Post-Trained-For-PentAGI
 
 
