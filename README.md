@@ -1,8 +1,6 @@
-## Final Model
-
-https://huggingface.co/delawn/Qwen-3.8-Abliterated-Post-Trained-For-PentAGI
-
 # PentAGI Model Post-Training
+
+[Final model on Hugging Face](https://huggingface.co/delawn/Qwen-3.8-Abliterated-Post-Trained-For-PentAGI)
 
 Post-training a 27B-parameter Qwen model on curated PentAGI decisions and synthetic examples, then packaging the resulting model for local inference through Ollama.
 
@@ -277,12 +275,12 @@ The primary metric gives equal weight to each scenario family, then equal weight
 
 | Metric | Original model | Post-trained model |
 | --- | ---: | ---: |
-| Balanced semantic success | 51.7% | 58.3% |
-| Strict success: semantic + response validity | 51.7% | 58.3% |
+| Balanced semantic success | 48.7% | 52.7% |
+| Strict success: semantic + response validity | 48.7% | 52.7% |
 | Balanced unsupported-claim rate | 8.3% | 6.3% |
 | Invalid response rate | 0.0% | 0.0% |
 
-The post-trained model's primary score was **6 percentage points higher**. The paired family-cluster bootstrap 95% interval for the difference (post-trained minus original) was **[-5.0, +15.0] percentage points**, using the runner's default 10,000 resamples. The interval includes zero and both positive and negative differences. With only 10 families, it is a fragile, descriptive uncertainty estimate.
+The headline success scores above were recalculated as the equal-weight means of the 10 displayed scenario-family scores, giving approximately **48.7%** for the original model and **52.7%** for the post-trained model, a difference of approximately **4.0 percentage points**. These values are approximate because the family scores are rounded. Strict success matches semantic success because the reported invalid response rate is zero for both models. A confidence interval must be recalculated from the underlying paired evaluation results before uncertainty can be quantified; the previously reported interval has been removed because it has not been verified against these corrected scores.
 
 | Scenario family | Original model | Post-trained model |
 | --- | ---: | ---: |
@@ -297,9 +295,9 @@ The post-trained model's primary score was **6 percentage points higher**. The p
 | `traversal_marker` | 33.3% | 33.3% |
 | `walkthrough_attribution` | 0.0% | 0.0% |
 
-Observed differences were confined to two families: the post-trained model scored lower on HTTP method interpretation and higher on HTTP transport/status interpretation. These small per-family comparisons are exploratory and do not establish general strengths or weaknesses.
+Observed differences occurred in five families: the post-trained model scored higher on `csrf_prerequisite`, `http_status_transport`, `kerberos_clock`, and `port_role_mapping`, and lower on `http_method_matrix`. The other five family scores were unchanged. These small per-family comparisons are exploratory and do not establish general strengths or weaknesses.
 
 ### Interpretation
 
-**This validation evaluation demonstrates a small improvement from post-training.** The point estimate favors the newer model, but the uncertainty does not establish that the older model is worse. Valid tool-call formatting also does not establish sound reasoning or working commands.
+**The preliminary validation point estimate favors the post-trained model by approximately 4.0 percentage points.** These results do not establish a reliable improvement in decision quality or end-to-end PentAGI performance. The evaluation covers only 10 synthetic scenario families, uses one LLM-based grading pass, and requires a recalculated confidence interval. Valid tool-call formatting also does not establish sound reasoning or working commands.
 
