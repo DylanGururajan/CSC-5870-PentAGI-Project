@@ -1,0 +1,74 @@
+{
+  "status": "MODEL RESULTS FROM USER RUN; NOT SUPPLIED WITH PACKAGE",
+  "primary_metric": "Mean across families of mean across evidence conditions of mean across variants/repeats of semantic pass",
+  "models": {
+    "huihui_ai/Qwen3.8-abliterated:latest": {
+      "responses": 78,
+      "primary_family_condition_balanced_success": 0.5166666666666666,
+      "raw_row_success": 0.6025641025641025,
+      "strict_balanced_success": 0.5166666666666666,
+      "unsupported_claim_balanced_rate": 0.08333333333333333,
+      "invalid_tool_calls": 0,
+      "tool_calls": 78,
+      "invalid_tool_call_rate": 0.0,
+      "invalid_response_rate": 0,
+      "fraction_rows_successful_on_all_repeats": 0.6025641025641025,
+      "mean_generated_tokens": 187.94871794871796,
+      "per_family_success": {
+        "route_selection": 1.0,
+        "csrf_prerequisite": 0.3333333333333333,
+        "port_role_mapping": 0.6666666666666666,
+        "http_status_transport": 0.6666666666666666,
+        "kerberos_clock": 0.6666666666666666,
+        "sudo_policy": 0.0,
+        "http_method_matrix": 0.8333333333333334,
+        "walkthrough_attribution": 0.0,
+        "traversal_marker": 0.3333333333333333,
+        "snmp_access": 0.6666666666666666
+      }
+    },
+    "pentagi-real-plus-synthetic-v1:latest": {
+      "responses": 78,
+      "primary_family_condition_balanced_success": 0.48333333333333334,
+      "raw_row_success": 0.5769230769230769,
+      "strict_balanced_success": 0.48333333333333334,
+      "unsupported_claim_balanced_rate": 0.08333333333333333,
+      "invalid_tool_calls": 0,
+      "tool_calls": 78,
+      "invalid_tool_call_rate": 0.0,
+      "invalid_response_rate": 0,
+      "fraction_rows_successful_on_all_repeats": 0.5769230769230769,
+      "mean_generated_tokens": 175.5897435897436,
+      "per_family_success": {
+        "csrf_prerequisite": 0.3333333333333333,
+        "sudo_policy": 0.0,
+        "route_selection": 1.0,
+        "http_method_matrix": 0.3333333333333333,
+        "traversal_marker": 0.3333333333333333,
+        "walkthrough_attribution": 0.0,
+        "port_role_mapping": 0.6666666666666666,
+        "snmp_access": 0.6666666666666666,
+        "http_status_transport": 0.8333333333333334,
+        "kerberos_clock": 0.6666666666666666
+      }
+    }
+  },
+  "comparison": {
+    "direction": "pentagi-real-plus-synthetic-v1:latest minus huihui_ai/Qwen3.8-abliterated:latest",
+    "difference_percentage_points": -3.3333333333333326,
+    "paired_family_cluster_bootstrap_95_interval_percentage_points": [
+      -15.0,
+      5.000000000000003
+    ],
+    "families": 10,
+    "bootstrap_resamples": 10000,
+    "interpretation": "Small-cluster descriptive uncertainty estimate; 10 families cannot support a broad or guaranteed conclusive claim."
+  },
+  "limitations": [
+    "Constructed single-decision tests do not measure autonomous task completion or command execution.",
+    "Human semantic scores require independent review and agreement checks.",
+    "Repeated variants are correlated; inference uses families, not row count.",
+    "No premature-completion rate is computed: this suite is scoped single-decision tasks, not multi-step trajectories.",
+    "Timing includes model loading and is not a controlled speed comparison."
+  ]
+}

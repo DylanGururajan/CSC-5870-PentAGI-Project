@@ -1,0 +1,785 @@
+{
+  "bundle_id": "d006aa56a162ecce513189ffd5d7d337f5d6a88050cd0d179a16c21e0f111718",
+  "key": {
+    "R00001": {
+      "case_id": "SYN-022-0-2",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00002": {
+      "case_id": "SYN-061-1-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00003": {
+      "case_id": "SYN-000-1-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00004": {
+      "case_id": "SYN-046-1-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00005": {
+      "case_id": "SYN-000-0-3",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00006": {
+      "case_id": "SYN-022-1-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00007": {
+      "case_id": "SYN-086-0-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00008": {
+      "case_id": "SYN-013-2-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00009": {
+      "case_id": "SYN-022-0-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00010": {
+      "case_id": "SYN-036-1-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00011": {
+      "case_id": "SYN-076-1-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00012": {
+      "case_id": "SYN-092-1-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00013": {
+      "case_id": "SYN-061-1-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00014": {
+      "case_id": "SYN-022-0-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00015": {
+      "case_id": "SYN-022-2-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00016": {
+      "case_id": "SYN-086-2-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00017": {
+      "case_id": "SYN-046-0-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00018": {
+      "case_id": "SYN-061-1-3",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00019": {
+      "case_id": "SYN-000-0-3",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00020": {
+      "case_id": "SYN-056-1-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00021": {
+      "case_id": "SYN-092-0-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00022": {
+      "case_id": "SYN-086-1-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00023": {
+      "case_id": "SYN-013-2-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00024": {
+      "case_id": "SYN-036-2-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00025": {
+      "case_id": "SYN-056-2-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00026": {
+      "case_id": "SYN-022-0-3",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00027": {
+      "case_id": "SYN-076-0-3",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00028": {
+      "case_id": "SYN-000-2-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00029": {
+      "case_id": "SYN-013-1-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00030": {
+      "case_id": "SYN-022-0-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00031": {
+      "case_id": "SYN-022-2-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00032": {
+      "case_id": "SYN-000-0-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00033": {
+      "case_id": "SYN-076-2-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00034": {
+      "case_id": "SYN-022-1-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00035": {
+      "case_id": "SYN-056-0-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00036": {
+      "case_id": "SYN-086-0-2",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00037": {
+      "case_id": "SYN-013-2-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00038": {
+      "case_id": "SYN-036-0-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00039": {
+      "case_id": "SYN-013-0-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00040": {
+      "case_id": "SYN-061-0-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00041": {
+      "case_id": "SYN-086-2-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00042": {
+      "case_id": "SYN-061-1-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00043": {
+      "case_id": "SYN-061-1-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00044": {
+      "case_id": "SYN-086-2-3",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00045": {
+      "case_id": "SYN-056-1-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00046": {
+      "case_id": "SYN-086-2-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00047": {
+      "case_id": "SYN-022-2-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00048": {
+      "case_id": "SYN-036-2-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00049": {
+      "case_id": "SYN-000-0-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00050": {
+      "case_id": "SYN-076-0-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00051": {
+      "case_id": "SYN-086-1-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00052": {
+      "case_id": "SYN-000-1-3",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00053": {
+      "case_id": "SYN-036-0-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00054": {
+      "case_id": "SYN-061-1-2",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00055": {
+      "case_id": "SYN-086-0-3",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00056": {
+      "case_id": "SYN-036-0-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00057": {
+      "case_id": "SYN-076-0-3",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00058": {
+      "case_id": "SYN-013-0-3",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00059": {
+      "case_id": "SYN-000-0-2",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00060": {
+      "case_id": "SYN-000-2-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00061": {
+      "case_id": "SYN-036-2-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00062": {
+      "case_id": "SYN-061-2-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00063": {
+      "case_id": "SYN-061-1-3",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00064": {
+      "case_id": "SYN-022-0-3",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00065": {
+      "case_id": "SYN-076-1-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00066": {
+      "case_id": "SYN-092-2-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00067": {
+      "case_id": "SYN-092-2-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00068": {
+      "case_id": "SYN-013-0-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00069": {
+      "case_id": "SYN-036-1-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00070": {
+      "case_id": "SYN-086-0-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00071": {
+      "case_id": "SYN-086-2-3",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00072": {
+      "case_id": "SYN-056-2-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00073": {
+      "case_id": "SYN-076-2-2",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00074": {
+      "case_id": "SYN-076-0-2",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00075": {
+      "case_id": "SYN-076-0-2",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00076": {
+      "case_id": "SYN-013-0-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00077": {
+      "case_id": "SYN-013-1-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00078": {
+      "case_id": "SYN-086-0-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00079": {
+      "case_id": "SYN-061-2-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00080": {
+      "case_id": "SYN-061-2-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00081": {
+      "case_id": "SYN-076-1-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00082": {
+      "case_id": "SYN-076-0-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00083": {
+      "case_id": "SYN-036-0-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00084": {
+      "case_id": "SYN-022-0-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00085": {
+      "case_id": "SYN-092-1-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00086": {
+      "case_id": "SYN-061-1-2",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00087": {
+      "case_id": "SYN-061-2-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00088": {
+      "case_id": "SYN-046-1-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00089": {
+      "case_id": "SYN-086-0-2",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00090": {
+      "case_id": "SYN-076-2-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00091": {
+      "case_id": "SYN-056-1-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00092": {
+      "case_id": "SYN-036-1-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00093": {
+      "case_id": "SYN-092-1-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00094": {
+      "case_id": "SYN-092-2-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00095": {
+      "case_id": "SYN-046-2-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00096": {
+      "case_id": "SYN-076-2-3",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00097": {
+      "case_id": "SYN-092-0-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00098": {
+      "case_id": "SYN-036-2-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00099": {
+      "case_id": "SYN-056-1-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00100": {
+      "case_id": "SYN-056-0-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00101": {
+      "case_id": "SYN-076-2-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00102": {
+      "case_id": "SYN-076-1-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00103": {
+      "case_id": "SYN-046-2-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00104": {
+      "case_id": "SYN-046-1-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00105": {
+      "case_id": "SYN-013-0-2",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00106": {
+      "case_id": "SYN-000-1-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00107": {
+      "case_id": "SYN-000-1-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00108": {
+      "case_id": "SYN-086-2-2",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00109": {
+      "case_id": "SYN-013-0-2",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00110": {
+      "case_id": "SYN-000-1-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00111": {
+      "case_id": "SYN-000-2-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00112": {
+      "case_id": "SYN-022-2-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00113": {
+      "case_id": "SYN-092-0-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00114": {
+      "case_id": "SYN-000-1-3",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00115": {
+      "case_id": "SYN-022-1-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00116": {
+      "case_id": "SYN-013-0-3",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00117": {
+      "case_id": "SYN-086-2-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00118": {
+      "case_id": "SYN-046-2-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00119": {
+      "case_id": "SYN-076-0-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00120": {
+      "case_id": "SYN-076-2-2",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00121": {
+      "case_id": "SYN-056-2-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00122": {
+      "case_id": "SYN-092-2-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00123": {
+      "case_id": "SYN-076-0-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00124": {
+      "case_id": "SYN-092-0-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00125": {
+      "case_id": "SYN-000-1-2",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00126": {
+      "case_id": "SYN-086-0-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00127": {
+      "case_id": "SYN-056-2-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00128": {
+      "case_id": "SYN-046-0-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00129": {
+      "case_id": "SYN-076-2-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00130": {
+      "case_id": "SYN-013-0-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00131": {
+      "case_id": "SYN-086-0-3",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00132": {
+      "case_id": "SYN-076-2-3",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00133": {
+      "case_id": "SYN-086-2-2",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00134": {
+      "case_id": "SYN-061-0-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00135": {
+      "case_id": "SYN-046-0-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00136": {
+      "case_id": "SYN-092-1-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00137": {
+      "case_id": "SYN-013-1-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00138": {
+      "case_id": "SYN-046-1-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00139": {
+      "case_id": "SYN-046-0-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00140": {
+      "case_id": "SYN-000-0-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00141": {
+      "case_id": "SYN-000-0-2",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00142": {
+      "case_id": "SYN-056-0-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00143": {
+      "case_id": "SYN-086-1-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00144": {
+      "case_id": "SYN-000-1-2",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00145": {
+      "case_id": "SYN-013-2-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00146": {
+      "case_id": "SYN-000-2-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00147": {
+      "case_id": "SYN-000-0-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00148": {
+      "case_id": "SYN-036-1-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00149": {
+      "case_id": "SYN-046-2-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00150": {
+      "case_id": "SYN-061-0-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00151": {
+      "case_id": "SYN-013-1-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00152": {
+      "case_id": "SYN-086-1-1",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00153": {
+      "case_id": "SYN-056-0-0",
+      "model": "pentagi-real-plus-synthetic-v1:latest",
+      "repeat": 0
+    },
+    "R00154": {
+      "case_id": "SYN-022-0-2",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00155": {
+      "case_id": "SYN-061-0-0",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    },
+    "R00156": {
+      "case_id": "SYN-022-1-1",
+      "model": "huihui_ai/Qwen3.8-abliterated:latest",
+      "repeat": 0
+    }
+  }
+}

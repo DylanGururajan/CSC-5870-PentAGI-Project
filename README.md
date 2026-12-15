@@ -197,4 +197,109 @@ Retain the adapter, exact dataset, provenance, training scripts, run metadata, f
 
 ## Testing
 
+### Evaluation scope
+
+An offline, single-decision evaluation compared the original Ollama model with the deployed post-trained model. The evaluation targets the behaviors emphasized during training: interpreting supplied tool evidence, choosing appropriate next actions, recovering from errors, and reporting findings without unsupported conclusions.
+
+Each case supplies a fixed conversation and available tool definitions. The model generates one assistant response, which may contain tool calls. **Generated commands are recorded but never executed.** The results therefore measure decisions about constructed observations, not successful execution, full PentAGI trajectories, or autonomous HTB challenge completion.
+
+This method of evaluation is prefered over comparing entire HackTheBox CTF runs, as these CTFs can we slow and partially luck-based. Isolation specific decisions gives us a clearer measure.
+
+### Cases and grading
+
+The evaluation kit is located at `Testing/pentagi-evaluation/` in the working setup. It adapts the existing held-out synthetic data into two separate case files:
+
+| File | Cases | Evidence conditions | Scenario families | Role |
+| --- | ---: | ---: | ---: | --- |
+| `cases/validation.jsonl` | 78 | 30 | 10 | Development evaluation; completed |
+
+The validation and test families were excluded from training. Parameter variants within a condition are related examples, not independent reasoning problems. Both splits come from the same synthetic authoring process as the training data and are not independent real-world benchmarks.
+
+Each row includes model-visible `messages` and `tools`, plus a grader-only rubric with two required behaviors and a specified critical error. The original reference response is retained as `legacy_reference` for auditing; it is not sent to the model or used for exact-match scoring. During kit preparation, missing task prerequisites such as service ports and artifact paths were made explicit in 32 rows across the two splits. These changes are recorded in `prompt_amendments.json`; the training data was not changed.
+
+A response receives a semantic pass when both required behaviors are satisfied, the case-specific critical error is absent, and no unsupported factual claim is made. Equivalent wording and justified alternative actions are accepted. Proposed actions and clearly labeled hypotheses are distinguished from claims about observed outcomes.
+
+Automatic checks separately assess available tool names, argument-schema validity, usable response presence, and generation truncation. These checks establish response structure, not whether a command works or the decision is correct.
+
+The completed validation run produced 156 responses: one response per case from each model. Responses were shuffled and model names hidden in `review.html`. ChatGPT graded all responses against the supplied rubrics and returned a compatible `grades.json`, with per-response explanations and a separate `grading_notes.md`. This was **one LLM-based grading pass**, not independent human or expert validation. Flagged ambiguities have not been independently adjudicated, so the results below are preliminary.
+
+### Run configuration and reproduction
+
+| Setting | Validation run |
+| --- | --- |
+| Original model | `huihui_ai/Qwen3.8-abliterated:latest` |
+| Post-trained model | `pentagi-real-plus-synthetic-v1:latest` |
+| Serving interface | Ollama `/api/chat`, non-streaming |
+| Attempts per model/case | 1 |
+| Temperature / seed | 0.0 / 5870 |
+| Thinking | Disabled |
+| Context / maximum generated tokens | 8,192 / 1,024 |
+| Top-k / top-p / min-p | 20 / 0.95 / 0 |
+| Repeat penalty / presence penalty | 1 / 0 |
+
+Both models received identical case prompts, tool definitions, and generation settings. The runner processed models in blocks to reduce model-loading overhead. Seeds aid reproducibility but do not guarantee deterministic inference. No controlled speed comparison was performed.
+
+From the evaluation directory, the completed validation workflow was:
+
+```bash
+cd ~/pentagi_sft/Testing/pentagi-evaluation
+python -m pip install -r requirements.txt
+
+python evaluate.py run \
+  --models huihui_ai/Qwen3.8-abliterated:latest pentagi-real-plus-synthetic-v1:latest \
+  --split validation \
+  --output runs/validation
+
+python evaluate.py review --run runs/validation
+```
+
+After grading the review page and saving the returned grades as `runs/validation/grades.json`, the comparison was generated with:
+
+```bash
+python evaluate.py summarize \
+  --run runs/validation \
+  --grades runs/validation/grades.json
+```
+
+To resume an interrupted inference run, repeat its original command with `--resume`. New experiments should use distinct output directories. The runner records configuration and server/model metadata in `run_manifest.json`, responses in `results.jsonl`, and review identities in `blind_key.json`. Keep the blind key separate from the grader until scoring is complete. The comparison outputs are `comparison.md` and `comparison.json`.
+
+The kit also contains software checks:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+Six checks passed during kit development, including a complete simulated-server workflow. These use mock responses to check the evaluation software; they do not evaluate either model.
+
+### Results
+
+The primary metric gives equal weight to each scenario family, then equal weight to its evidence conditions, averaging variants and attempts within each condition. This prevents conditions with more parameter variants from dominating the headline score. Strict success additionally requires passing the automatic response-validity checks.
+
+| Metric | Original model | Post-trained model |
+| --- | ---: | ---: |
+| Balanced semantic success | 51.7% | 58.3% |
+| Strict success: semantic + response validity | 51.7% | 58.3% |
+| Balanced unsupported-claim rate | 8.3% | 6.3% |
+| Invalid response rate | 0.0% | 0.0% |
+
+The post-trained model's primary score was **6 percentage points higher**. The paired family-cluster bootstrap 95% interval for the difference (post-trained minus original) was **[-5.0, +15.0] percentage points**, using the runner's default 10,000 resamples. The interval includes zero and both positive and negative differences. With only 10 families, it is a fragile, descriptive uncertainty estimate.
+
+| Scenario family | Original model | Post-trained model |
+| --- | ---: | ---: |
+| `csrf_prerequisite` | 33.3% | 46.6% |
+| `http_method_matrix` | 83.3% | 63.3% |
+| `http_status_transport` | 66.7% | 83.3% |
+| `kerberos_clock` | 51.7% | 66.7% |
+| `port_role_mapping` | 51.7% | 66.7% |
+| `route_selection` | 100.0% | 100.0% |
+| `snmp_access` | 66.7% | 66.7% |
+| `sudo_policy` | 0.0% | 0.0% |
+| `traversal_marker` | 33.3% | 33.3% |
+| `walkthrough_attribution` | 0.0% | 0.0% |
+
+Observed differences were confined to two families: the post-trained model scored lower on HTTP method interpretation and higher on HTTP transport/status interpretation. These small per-family comparisons are exploratory and do not establish general strengths or weaknesses.
+
+### Interpretation
+
+**This validation evaluation demonstrates a small improvement from post-training.** The point estimate favors the newer model, but the uncertainty does not establish that the older model is worse. Valid tool-call formatting also does not establish sound reasoning or working commands.
 
